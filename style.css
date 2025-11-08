@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e4ecf7;
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor {
+    width: 400px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.formulario {
+    padding: 10px;
+}
+
+#titulo {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 15px;
+}
+
+.campo-texto {
+    width: 95%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 2px solid #003366;
+    border-radius: 5px;
+}
+
+.area-texto {
+    width: 95%;
+    border: 2px solid #003366;
+    border-radius: 5px;
+    padding: 8px;
+}
+
+#enviar {
+    background-color: #003366;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#enviar:hover {
+    background-color: #0055aa;
+}
+
+.intereses-titulo {
+    font-weight: bold;
+    color: #003366;
+}

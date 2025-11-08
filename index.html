@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de la persona Usuaria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1 id="titulo">Registro de la persona usuaria</h1>
+
+        <form class="formulario">
+            <label for="Nombre">Nombre(s):</label><br>
+            <input type="text" id="Nombre" name="Nombre" class="campo-texto"><br>
+
+            <label for="Apellido">Apellido(s):</label><br>
+            <input type="text" id="Apellido" name="Apellido" class="campo-texto"><br>
+
+            <label for="email">Correo electrónico:</label><br>
+            <input type="email" id="email" name="email" class="campo-texto"><br>
+
+            <label for="psswrd">Contraseña:</label><br>
+            <input type="password" id="psswrd" name="psswrd" class="campo-texto"><br>
+
+            <label for="txtarea">Descripción acerca de ti:</label><br>
+            <textarea id="txtarea" name="txtarea" rows="4" class="area-texto" placeholder="Escribe una pequeña descripción acerca de ti..."></textarea><br>
+
+            <p class="intereses-titulo">Selecciona tus intereses:</p>
+
+            <label><input type="checkbox" name="interes" value="Tecnología"> Tecnología</label><br>
+            <label><input type="checkbox" name="interes" value="Arte"> Arte</label><br>
+            <label><input type="checkbox" name="interes" value="Deporte"> Deporte</label><br>
+            <label><input type="checkbox" name="interes" value="Leer"> Leer</label><br>
+            <label><input type="checkbox" name="interes" value="Viajar"> Viajar</label><br>
+            <label><input type="checkbox" name="interes" value="Cine"> Cine</label><br><br>
+
+            <input type="submit" id="enviar" value="Registrarse">
+        </form>
+    </div>
+</body>
+</html>
